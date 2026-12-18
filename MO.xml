@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: The LineageOS Project
+    SPDX-License-Identifier: Apache-2.0
+-->
+<apns version="8">
+    <apn
+        mcc="455"
+        mnc="02"
+        carrier="中國電信(China Telecom) MMS"
+        apn="ctwap"
+        authtype="3"
+        mmsc="http://mmsc.vnet.mobi"
+        mmsport="80"
+        mmsproxy="10.0.0.200"
+        protocol="IPV4V6"
+        roaming_protocol="IPV4V6"
+        type="mms"
+    />
+    <apn
+        mcc="455"
+        mnc="02"
+        carrier="中國電信(China Telecom) NET"
+        apn="ctnet"
+        authtype="3"
+        protocol="IPV4V6"
+        roaming_protocol="IPV4V6"
+        type="default,ia,supl,xcap"
+    />
+    <apn
+        mcc="455"
+        mnc="07"
+        carrier="中國電信(China Telecom) MMS"
+        apn="ctwap"
+        authtype="3"
+        mmsc="http://mmsc.vnet.mobi"
+        mmsport="80"
+        mmsproxy="10.0.0.200"
+        protocol="IPV4V6"
+        roaming_protocol="IPV4V6"
+        type="mms"
+    />
+    <apn
+        mcc="455"
+        mnc="07"
+        carrier="中國電信(China Telecom) NET"
+        apn="ctnet"
+        authtype="3"
+        protocol="IPV4V6"
+        roaming_protocol="IPV4V6"
+        type="default,ia,supl,xcap"
+    />
+</apns>
