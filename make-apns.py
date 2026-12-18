@@ -82,8 +82,9 @@ def serialize(version, rows):
             element.tail = '\n    '
         root[-1].tail = '\n'
 
-    xml = ElementTree.tostring(root, encoding='utf-8')
+    xml = ElementTree.tostring(root, encoding='ascii')
     xml = xml.replace(b'&amp;#13;', b'&#13;')
+    xml = xml.split(b'?>', 1)[1]
 
     return (
         b'<?xml version="1.0" encoding="utf-8"?>\n'
