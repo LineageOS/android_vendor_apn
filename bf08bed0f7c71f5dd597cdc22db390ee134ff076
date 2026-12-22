@@ -34,6 +34,24 @@
       "parentUuid": "2e8078cc_07fb0f38",
       "revId": "bf08bed0f7c71f5dd597cdc22db390ee134ff076",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "af56e31e_e0c7a9f2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38341
+      },
+      "writtenOn": "2026-12-22T09:34:55Z",
+      "side": 1,
+      "message": "I had Claude dig through my notes and logs for this one. Short answer: not with Youfone, my SIM expired before I had a build with the new list. But I did test it with a Simyo SIM, also on KPN\u0027s network, on a Moto G8 Plus with LineageOS 24.0. It attaches to LTE, IMS registers over KPN\u0027s \"ims\" APN, and an incoming VoLTE call worked with audio both ways. That phone needed a fix for its modem config first, but that was unrelated to the APNs.\n\nI\u0027d expect Youfone to work too. The IPv4-only AH entry that broke the attach is gone, and Android\u0027s carrier list has no Youfone entry, so the SIM should resolve to KPN Mobiel (carrier_id 1644) and get the same APNs as Simyo. The one thing I can\u0027t confirm is the LTE attach itself, since Youfone only got IPv6 bearers there.\n\nSo if you can get hold of a Youfone SIM, a test would be very welcome. If you update in place, reset the APNs to default first (Settings → APN): on my Nokia the old list stayed active after the update until I did that.",
+      "parentUuid": "81aa5a92_1dd53d6f",
+      "revId": "bf08bed0f7c71f5dd597cdc22db390ee134ff076",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ],
   "submitRequirementResults": [
