@@ -16,6 +16,24 @@
       "message": "Tested on a Nokia 7.1 (LineageOS 23.2) with a Youfone SIM (MVNO on KPN, 204-08): the \"ims\" APN from this change works for Youfone too, IMS registers with KPN\u0027s P-CSCFs and VoLTE calls work both ways.\n\nYoufone still can\u0027t attach to LTE with this change alone, though. With the wildcard types gone, no 204-08 entry serves \"ia\", so the attach uses the first \"default\" entry, AH Mobiel Internet (protocol IP). Youfone on KPN LTE only grants IPv6 bearers (ONLY_IPV6_ALLOWED), so the attach fails and the phone ends up emergency-only (KPN has dropped 2G for Youfone, cause 11). I\u0027ve uploaded https://review.lineageos.org/c/LineageOS/android_vendor_apn/+/508549 for that: it matches the Youfone entries on SPN, gives Youfone Internet the \"ia\" type and adds a Youfone IMS entry. It doesn\u0027t depend on this change.",
       "revId": "bf08bed0f7c71f5dd597cdc22db390ee134ff076",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "81aa5a92_1dd53d6f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38141
+      },
+      "writtenOn": "2026-12-22T08:25:38Z",
+      "side": 1,
+      "message": "Thanks a lot for testing this with Youfone, and sorry I didn\u0027t reply sooner! Good to know VoLTE works both ways there.\n\nKPN now has an IMS entry through the Pixel APN import (509610), so this change isn\u0027t needed anymore. I saw that your Youfone change (508549) was closed as well. Does Youfone attach to LTE for you with the new list? If not, I\u0027m happy to help test on a KPN network SIM.",
+      "parentUuid": "2e8078cc_07fb0f38",
+      "revId": "bf08bed0f7c71f5dd597cdc22db390ee134ff076",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ],
   "submitRequirementResults": [
