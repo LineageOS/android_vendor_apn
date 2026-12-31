@@ -53,6 +53,30 @@ overrides:
     protocol: IPV4V6
     roaming_protocol: IPV4V6
 - match:
+    carrier: 1&1 DE IMS
+    carrier_id: null
+    mcc: '208'
+    mnc: '01'
+    apn: ims
+    type: ims
+    mvno_type: null
+    mvno_match_data: null
+  set:
+    mvno_type: iccid
+    mvno_match_data: '894936'
+- match:
+    carrier: 1&1 Internet
+    carrier_id: null
+    mcc: '208'
+    mnc: '01'
+    apn: internet
+    type: default,supl
+    mvno_type: null
+    mvno_match_data: null
+  set:
+    mvno_type: iccid
+    mvno_match_data: '894936'
+- match:
     carrier: TURKCELL INTERNET
     carrier_id: '1735'
     mcc: '286'
